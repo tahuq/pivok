@@ -1,0 +1,15 @@
+services:
+  web:
+    image: nginx
+    ports:
+      - "8080:80"
+      - 22:22
+  api:
+    image: api
+    ports:
+      - "8080:3000"
+      - "127.0.0.1:9000:9000"
+  admin:
+    image: admin
+    ports:
+      - "70000:80"
